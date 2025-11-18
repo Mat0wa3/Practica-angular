@@ -1,12 +1,19 @@
-import { Component, signal } from '@angular/core';
+import { Component, AfterViewInit } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { CardWorkoutComponent } from './shared/components/card-workout/card-workout';
+
+declare const lucide: any;
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [RouterOutlet, CardWorkoutComponent],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
-export class App {
-  protected readonly title = signal('nuevo-proyecto');
+export class AppComponent implements AfterViewInit {
+  title = 'workout-tracker-app';
+
+  ngAfterViewInit() {
+    lucide.createIcons();
+  }
 }

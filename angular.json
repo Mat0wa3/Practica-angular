@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "nuevo-proyecto": {
+    "workout-tracker-app": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -56,10 +56,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "nuevo-proyecto:build:production"
+              "buildTarget": "workout-tracker-app:build:production"
             },
             "development": {
-              "buildTarget": "nuevo-proyecto:build:development"
+              "buildTarget": "workout-tracker-app:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -90,6 +90,6 @@
     }
   },
   "cli": {
-    "analytics": false
+    "analytics": "3d3a84b2-94be-49b4-9ffa-251314612cf9"
   }
 }
